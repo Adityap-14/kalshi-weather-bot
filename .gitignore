@@ -1,0 +1,24 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.kalshi/
+telegram-config.json
+*credentials*
+
+# Runtime data (this repo is code only — trading data lives outside it)
+data/
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# Not part of this project — misplaced files
+docs/superpowers/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

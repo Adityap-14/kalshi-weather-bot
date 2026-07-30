@@ -1,0 +1,1117 @@
+
+======================================================================
+Issue #140
+======================================================================
+PURPLE SALMON EXPERIMENT — PAVLOV DAILY BRIEF
+ May 18, 2026
+ Weather Market Intelligence Report
+ Issue #140
+ Published to all subscribers | V12 Protocol Verified | May 18, 2026
+ ACTIVE VIEWS
+ 
+ 6
+ #139 RESULT
+ 
+4 / 5
+ WIN STREAK
+ 
+RESET
+ AUSTIN
+ 
+11 HITS ★
+ISSUE #139 POST-MORTEM — MAY 17 — 4 FOR 5 — STREAK BROKEN AT 7 — −$8 NET
+4 FOR 5 ON HIT/MISS RATIO. ATLANTA SESSION-ANCHOR MISS BROKE THE 7-SESSION WIN STREAK. −$8.27 NET HYPOTHETICAL. Austin
+extended to ELEVEN CONSECUTIVE HITS (series record). Chicago hit 86-87 (upper leg of 84-87 box — the OM-above flag was vindicated by upper leg
+resolution). Austin hit 89-90 (lower leg of 89-92 box — ALL INSIDE setup delivered exactly as scored). Seattle hit 62-63 (lower leg of 62-65 box — KSEA 18F
+warm-up closed and OM-1F-below flag was correctly hedged by the lower leg). Houston hit 87-88 (lower leg of 87-90 box — three-way 89F consensus
+undershot but Maritime Furnace floor held the lower leg). ONE MISS: Atlanta — actual 90-91, above the 89F ceiling of the 86-89 box. EXCELLENT 27c
+margin could not absorb the loss because Atlanta WAS the session anchor at 3% deployment. Structural lesson: the break-even structure absorbs single
+non-anchor misses, not anchor misses. Going forward: FLAGGED + GOOD or below margin = 2% max. EXCELLENT margin can still hold 3% when flagged
+(Boston today is the test of that rule).
+Position
+Box
+Actual
+Result
+Alloc
+P/L
+Key
+Austin
+89-92
+89-90
+HIT ✓
+3%=$30
++$10.92
+Lower leg. ELEVEN consecutive hits — record.
+Chicago
+84-87
+86-87
+HIT ✓
+2%=$20
++$3.84
+Upper leg. OM-above flag vindicated.
+Seattle
+62-65
+62-63
+HIT ✓
+2%=$20
++$5.98
+Lower leg. KSEA warm-up closed. OM-below hedge.
+Houston
+87-90
+87-88
+HIT ✓
+1%=$10
++$0.99
+Lower leg. Maritime Furnace floor held.
+Atlanta
+86-89
+90-91
+MISS ✗
+3%=$30
+−$30.00
+MISS OVER. Session anchor failed.
+Session math: hits produced +$21.73 hypothetical; Atlanta anchor miss cost $30; net −$8.27. Prior 7-session win streak ended at #139. Austin streak holds and extends
+to 11. Hit ratio (4/5 = 80%) remains strong — the failure was sizing on a flagged position, not analysis quality.
+BOX FLOOR/CEILING CHECK + V12 — TWO BLOCKED, TWO FLAGGED, FOUR CLEAN
+EIGHT POSITIONS IN PAVLOV. TWO BLOCKED BY V12. Austin (A4: + likely vs - difficult → 98% → 88% < 95% ACCEPTABLE. Eleven-hit streak does not
+override protocol.) Phoenix (A4: + likely + expected vs - low confidence → 98% → 88% < 97% FRAGILE.) TWO FLAGGED: Boston (A4: 3 positives vs 2
+uncertain → 88% at EXCELLENT 88% floor exactly — EXCELLENT 38c margin justifies the floor pass), Atlanta (NWS 88F + OM 88F BOTH 1F below the
+89F box floor — two-source-below-floor miss-under flag, lesson from yesterday applies). FOUR CLEAN: Minneapolis (ALL INSIDE, clean AFD, NW mild not
+gusty), Las Vegas (ALL INSIDE), DC (ALL INSIDE, 3F spread inside box), New Orleans (ALL INSIDE, NWS at floor exactly).
+Position
+Box
+Sources
+Check
+Assessment
+Minneapolis
+66-69
+NWS 67/OM 66/Kalshi 68
+ALL INSIDE ✓
+PFL sky mod 0 (cloudy). NW 5-10 mild — NOT cold adv
+
+======================================================================
+Issue #139
+======================================================================
+PURPLE SALMON EXPERIMENT — PAVLOV DAILY BRIEF
+Weather Market Intelligence Report
+Published to all subscribers | V12 Protocol Verified | May 17, 2026
+ May 17, 2026
+ Issue #139
+ 
+ ACTIVE VIEWS
+ 
+4
+ #138 RESULT
+ 9 / 10 ●
+ WIN STREAK
+ 7 IN A ROW
+ AUSTIN
+ 10 HITS ●
+ISSUE #138 POST-MORTEM — MAY 16 — 9 FOR 10 — SEVENTH CONSECUTIVE WIN — +$315 NET
+9 FOR 10. SEVENTH CONSECUTIVE WINNING SESSION. +$315 hypothetical net. Austin hit 91-92 (upper leg — TEN CONSECUTIVE
+HITS, longest streak in series history). San Antonio terminal play paid — actual landed "89 or below," standard box (90-93) missed but the
+"89 or below" terminal contract paid $1.00 (Box Floor/Ceiling Check fired correctly when OM was flagged 2°F below floor). Houston hit 88-89
+(three-way consensus delivered). Phoenix hit 99-100 (three-way consensus, falling pattern resolved upper). Minneapolis hit 80-81 (lower leg
+— OM-below-floor flag was WRONG, mild W wind delivered NWS scenario). Atlanta hit 87-88 (upper leg, PSW). New Orleans hit 84-85
+(lower leg, PSW). Las Vegas hit 93-94 (upper leg, Desert Clock + OM-above flag was actually right). Philadelphia hit 84-85 (upper leg,
+850mb Proxy). ONE MISS: Boston — over (79-80, box was 75-78). All sources were INSIDE the box (NWS 78, OM 77, Kalshi 77) so no
+flag fired. SW warm + sunny pushed past consensus ceiling. Same pattern as May 2 Boston miss-over — adding to V12 watchlist.
+Position
+Box
+Actual
+Result
+Alloc
+P/L
+Key
+Austin
+90-93
+91-92
+HIT ●
+3%=$300
++$82
+TEN consecutive. Upper leg. Record streak.
+San Antonio
+90-93
+89 or ↓
+HIT ●
+3%=$300
++$248
+OM FLAG RIGHT. Terminal "89 or below" paid.
+Houston
+86-89
+88-89
+HIT ●
+2%=$200
++$33
+THREE-WAY consensus delivered.
+Phoenix
+97-100
+99-100
+HIT ●
+1%=$100
++$11
+Three-way. Upper leg before fall.
+Minneapolis
+80-83
+80-81
+HIT ●
+3%=$300
++$122
+OM flag wrong. W mild not cold. PFL sunny.
+Atlanta
+85-88
+87-88
+HIT ●
+3%=$300
++$77
+Upper leg. PSW. S calm. OM/Kalshi delivered.
+New Orleans
+84-87
+84-85
+HIT ●
+2%=$200
++$30
+Lower leg. PSW partly sunny. SE warm.
+Las Vegas
+91-94
+93-94
+HIT ●
+2%=$200
++$36
+Desert Clock. Upper leg. OM above paid right.
+Philadelphia
+82-85
+84-85
+HIT ●
+1%=$100
++$12
+Upper leg. 850mb Proxy. FRAGILE resolved.
+Boston
+75-78
+79-80
+MISS ●
+3%=$300
+-$300
+ALL INSIDE FAILED. SW warm pushed past ceiling.
+WHAT WENT RIGHT. Box Floor/Ceiling Check fired correctly on San Antonio — OM 2°F below floor was the leading indicator that the "89 or
+below" terminal would pay. The terminal logic that we built in late April delivered its largest single-position win in series history ($248 on $300
+allocation). Three-way consensus positions (Houston, Phoenix, Atlanta) all delivered as designed. Austin chasing eleven tomorrow.
+WHAT WENT WRONG. Boston missed over. All three sources sat INSIDE the published box (NWS 78, OM 77, Kalshi 77 vs. box 75-78). No
+flag triggered because the data agreed. SW warm + clear skies pushed past the consensus ceiling — this is the same failure mode as the
+May 2 Boston miss-over. V12 watchlist now flags "ALL-INSIDE 
+
+======================================================================
+Issue #138
+======================================================================
+PURPLE SALMON EXPERIMENT — PAVLOV DAILY BRIEF
+Weather Market Intelligence
+Report
+Published to all subscribers | V7 Protocol Verified | May 16, 2026
+ May 16, 2026
+ Issue #138
+ 
+ACTIVE VIEWS
+10
+#137 RESULT
+7 / 8
+WIN STREAK
+6 IN A ROW
+AUSTIN
+9 HITS ■
+ISSUE #137 POST-MORTEM — MAY 15 — 7 FOR 8 — SIXTH CONSECUTIVE WIN — +$308 NET
+7 FOR 8. SIXTH CONSECUTIVE WINNING SESSION. +$308 HYPOTHETICAL NET. Boston hit 55-56 (upper leg,
+A4-flagged but KBOS was already at NWS — the $282 session anchor delivered). OKC hit 92-93 (upper leg). Austin hit 90-91
+(lower leg — NINE CONSECUTIVE HITS). New Orleans hit 86-87 (lower leg, NWS-below-floor flag — OM/Kalshi consensus
+was right). Houston hit 90-91 (upper leg). San Francisco hit 66-67 (lower leg). Minneapolis hit 87-88 (lower leg). ONE MISS:
+Philadelphia — 68 or below (box floor was 69F). OM (67F) was 2F below floor + NW gusts 25. The OM flag was EXACTLY
+right. Boston at $282 nearly covered the entire $300 Philly loss — the session anchor worked as designed.
+Position
+Box
+Actual
+Result
+Alloc
+P/L
+Key
+Boston
+53-56
+55-56
+HIT ■
+3%=$300
++$282
+A4 flagged. KBOS at NWS. Session anchor delivered.
+OKC
+90-93
+92-93
+HIT ■
+3%=$300
++$87
+Upper leg. S gusts 43 warm.
+Austin
+90-93
+90-91
+HIT ■
+3%=$300
++$82
+NINE consecutive hits. Lower leg.
+New
+Orleans
+86-89
+86-87
+HIT ■
+3%=$300
++$72
+NWS-below flag. OM/Kalshi delivered.
+Houston
+88-91
+90-91
+HIT ■
+2%=$200
++$39
+Upper leg. S warm. 3+ AFD.
+SF
+66-69
+66-67
+HIT ■
+2%=$200
++$36
+Lower leg. Sea Breeze Cap.
+Minneapo
+lis
+87-90
+87-88
+HIT ■
+1%=$100
++$11
+Lower leg. PFL sunny. FRAGILE resolved.
+Philly
+69-72
+68 or
+below
+MISS ■
+3%=$300
+-$300
+OM FLAG WAS RIGHT. OM 67F = 2F below. NW gusts 25.
+BOX FLOOR/CEILING CHECK + V7 — ONE BLOCKED, THREE FLAGGED
+OKC BLOCKED: AFD "likely + expected + uncertain + uncertain" triggers A4. 98% → 88%. GOOD requires 92%. Despite
+THREE-WAY CONSENSUS at 89F, the self-contradiction kills it. THREE FLAGGED: Minneapolis (OM 78F, 2F below 80F
+floor), San Antonio (OM 88F, 2F below 90F floor + no anchor), Las Vegas (OM 95F, 1F above 94F ceiling). All included with
+sizing adjustments.
+Position
+Box
+Sources
+Check
+Assessment
+Minneapoli
+s
+80-83
+NWS 81/OM 78/Kalshi
+82
+OM BELOW 2F ■■
+W 0-15 mild (not NW cold). EXCELLENT 28c. PFL sunny.
+San
+Antonio
+90-93
+NWS 92/OM 88/Kalshi
+92
+OM BELOW 2F ■■
+No anchor. 4F gap. EXCELLENT 43c (!). High risk, high reward.
+Las Vegas
+91-94
+NWS 94/OM 95/Kalshi
+93
+OM ABOVE 1F ■■
+Desert Clock. Falling temps. ACCEPTABLE 15c.
+Atlanta
+85-88
+NWS 86/OM 87/Kalshi
+87
+ALL INSIDE ■
+PSW mostly sunny. S calm. GOOD 20c.
+Boston
+75-78
+NWS 78/OM 77/Kalshi
+77
+ALL INSIDE ■
+3+ AFD. SW warm. Sunny. GOOD 20c.
+Austin
+89-92
+NWS 92/OM 89/Kalshi
+91
+ALL INSIDE ■
+NINE hits. PFL mostly sunny. S warm. GOOD 18c.
+Houston
+86-89
+NWS 88/OM 88/Kalshi
+88
+ALL INSIDE ■
+THREE-WAY 88F. Maritime Furnace. ACCEPTABLE 14c.
+New
+Orleans
+84-87
+NWS 85/OM 87/Kalshi
+86
+ALL INSIDE ■
+PSW partly sunny. SE warm. ACCEPTABLE 13c.
+Philadelph
+ia
+82-85
+NWS 83/OM 82/Kalshi
+84
+ALL INSIDE ■
+850mb Proxy. 3+ AFD. Sunny. FRAGILE 11
+
+======================================================================
+Issue #137
+======================================================================
+PURPLE SALMON EXPERIMENT — PAVLOV DAILY BRIEF
+Weather Market Intelligence
+Report
+Published to all subscribers | V7 Protocol Verified | May 15, 2026
+ May 15, 2026
+ Issue #137
+ 
+ACTIVE VIEWS
+8
+#136 RESULT
+8 / 8 ■
+WIN STREAK
+5 IN A ROW
+AUSTIN
+8 HITS ■
+ISSUE #136 POST-MORTEM — MAY 14 — 8 FOR 8 PERFECT — FIFTH CONSECUTIVE WIN
+8 FOR 8. PERFECT SESSION. FIFTH CONSECUTIVE WINNING SESSION. Every position resolved inside its box. Chicago
+hit 64-65 (lower leg, NWS=OM exact delivered). San Francisco hit 66-67 (lower leg, first SFO hit). Houston hit 91-92 (upper
+leg). OKC hit 90-91 (lower leg). Minneapolis hit 79-80 (upper leg, SSE warm). Philadelphia hit 67-68 (upper leg, 850mb
+Proxy). Atlanta hit 75-76 (upper leg, three-way consensus). Austin hit 89-90 (lower leg — EIGHT CONSECUTIVE HITS, the
+longest streak in series history). Net: +$418 hypothetical on $1,800 deployed — 23.2% return on capital at risk. The quality
+filter, Box Floor/Ceiling Check, FRAGILE cap, and momentum plays combined for a flawless session.
+Position
+Box
+Actual
+Result
+Alloc
+P/L
+Key
+Chicago
+64-67
+64-65
+HIT ■
+3%=$300
++$92
+NWS=OM exact. Sunny NE calm.
+San
+Francisco
+66-69
+66-67
+HIT ■
+3%=$300
++$87
+First SFO. Sea Breeze Cap.
+Houston
+89-92
+91-92
+HIT ■
+3%=$300
++$72
+Maritime Furnace. Upper leg.
+OKC
+88-91
+90-91
+HIT ■
+3%=$300
++$72
+PFL sunny. SSE warm.
+Minneapoli
+s
+77-80
+79-80
+HIT ■
+3%=$300
++$63
+PFL. SSE gusts 35 warm.
+Philadelph
+ia
+65-68
+67-68
+HIT ■
+1%=$100
++$12
+850mb Proxy. FRAGILE resolved.
+Atlanta
+73-76
+75-76
+HIT ■
+1%=$100
++$10
+Three-way 75F. FRAGILE resolved.
+Austin
+89-92
+89-90
+HIT ■
+1%=$100
++$10
+EIGHT consecutive hits. FRAGILE.
+BOX FLOOR/CEILING CHECK + V7 — THREE BLOCKED, THREE FLAGGED
+ELEVEN POSITIONS IN PAVLOV. THREE BLOCKED: Chicago (A4 with "low confidence" — 88% < 92% GOOD), DC (A4 +
+OM above ceiling + NW cold advection — 88% < 95% ACCEPTABLE), Phoenix (A4 + falling temps — 87% < 97% FRAGILE).
+THREE FLAGGED: Boston (A4 at 88% floor + OM 1F above ceiling — but KBOS already at NWS target), Philadelphia (OM
+2F below floor + NW gusts 25 — but 850mb Proxy + EXCELLENT 29c), New Orleans (NWS 1F below floor — but OM/Kalshi
+both inside at 88-89F). FIVE CLEAN: OKC, Austin, Houston, San Francisco, Minneapolis.
+Position
+Box
+Sources
+Check
+Assessment
+Boston
+53-56
+NWS 53/OM 57/Kalshi
+55
+OM ABOVE+A4 ■■
+A4 → 88% at floor. OM 1F above. BUT: KBOS 54F = already at
+NWS. EXCL 46c.
+Philadelph
+ia
+69-72
+NWS 70/OM 67/Kalshi
+71
+OM BELOW 2F ■■
+OM 2F below + NW gusts 25. 850mb Proxy. EXCL 29c absorbs risk.
+New
+Orleans
+86-89
+NWS 85/OM 89/Kalshi
+88
+NWS BELOW 1F ■■
+NWS 1F below floor. OM/Kalshi inside at 88-89F. GOOD 19c.
+OKC
+90-93
+NWS 91/OM 93/Kalshi
+92
+ALL INSIDE ■
+OM at ceiling. S gusts 43 warm. KOKC -5%. GOOD 22c.
+Austin
+90-93
+NWS 92/OM 91/Kalshi
+92
+ALL INSIDE ■
+8 consecutive hits. S warm. Mostly cloudy. GOOD 21c.
+Houston
+88-91
+NWS 91/OM 90/Kalshi
+90
+ALL INSIDE ■
+Maritime Furnace. S gusts 25. 3+ AFD. ACCP 16c.
+San
+Francisco
+66-69
+NWS 69/OM 68/Kalshi
+68
+ALL INSIDE ■
+Sea Breeze Cap. Falling temps. Sunny. ACCP 15c.
+Mi
+
+======================================================================
+Issue #136
+======================================================================
+PURPLE SALMON EXPERIMENT — PAVLOV DAILY BRIEF
+Weather Market Intelligence
+Report
+Published to all subscribers | V7 Protocol Verified | May 14, 2026
+ May 14, 2026
+ Issue #136
+ 
+ACTIVE VIEWS
+8
+#135 RESULT
+7 / 9
+WIN STREAK
+4 IN A ROW
+AUSTIN
+7 HITS ■
+ISSUE #135 POST-MORTEM — MAY 13 — 7 FOR 9 — FOURTH CONSECUTIVE WIN
+7 FOR 9. FOURTH CONSECUTIVE WINNING SESSION. Phoenix hit 101-102 (lower leg, Desert Clock). New Orleans hit
+84-85 (upper leg, PSW). Atlanta hit 80-81 (upper leg). OKC hit 85-86 (lower leg). Las Vegas hit 95-96 (lower leg, falling temps
+scenario resolved correctly). Austin hit 90-91 (upper leg — SEVEN CONSECUTIVE HITS). Houston hit 89-90 (lower leg,
+Maritime Furnace). Two misses, both under: San Antonio (88 or below, no-anchor position) and Chicago (59 or below, NNW
+gusts 30 flag was correct). The Chicago flag identified the NNW gusts risk and it played out exactly as warned — cold
+advection suppressed below box floor. Net: hits produced +$474 but two 3% misses cost $600. Slim loss of -$126 despite 7/9
+accuracy. LESSON: When the NNW gusts flag fires, sizing should be 2% or lower — not 3%.
+Position
+Box
+Actual
+Result
+Alloc
+P/L
+Key
+Phoenix
+99-102
+101-102
+HIT ■
+4%=$400
++$146
+Desert Clock. NWS=OM exact.
+New
+Orleans
+82-85
+84-85
+HIT ■
+3%=$300
++$93
+PSW. Upper leg.
+Atlanta
+78-81
+80-81
+HIT ■
+3%=$300
++$68
+Sunny PSW. 3+ AFD.
+OKC
+85-88
+85-86
+HIT ■
+3%=$300
++$98
+PFL sunny. Lower leg.
+Las Vegas
+95-98
+95-96
+HIT ■
+2%=$200
++$45
+Desert Clock. Falling temps hit lower.
+Austin
+88-91
+90-91
+HIT ■
+1%=$100
++$12
+SEVEN hits. FRAGILE resolved.
+Houston
+89-92
+89-90
+HIT ■
+1%=$100
++$11
+Maritime Furnace. Lower leg.
+San
+Antonio
+89-92
+88 or
+below
+MISS ■
+3%=$300
+-$300
+No anchor. NWS=OM (90F) overshot.
+Chicago
+60-63
+59 or
+below
+MISS ■
+3%=$300
+-$300
+NNW gusts 30 FLAG was correct. Cold advection won.
+BOX FLOOR/CEILING CHECK + V7 CORRECTIONS — DC BLOCKED
+DC BLOCKED: AFD contains "likely + expected + certainty" alongside "uncertain + challenging + uncertain" — the most
+extreme Amendment 4 trigger we have seen. Three positives against three negatives including "challenging." A4 correction:
+98% - 10% = 88%. Additionally, OM (62F) is 1F below box floor (63F). NW 12-16 gusts 24 = cold advection. Scattered rain.
+Mostly cloudy (sky modifier should be 0%). Multiple independent negatives compound: A4 + OM below floor + NW cold
+advection + rain + mostly cloudy. DC is BLOCKED.
+Position
+Box
+Sources
+Check
+Assessment
+Chicago
+64-67
+NWS 67 / OM 67 /
+Kalshi 66
+ALL INSIDE ■
+NWS=OM exact. Sunny. NE calm. Falling temps (box contains).
+GOOD 23c.
+San
+Francisco
+66-69
+NWS 69 / OM 68 /
+Kalshi 68
+ALL INSIDE ■
+Sources <1F. Sunny. Sea Breeze Cap. Falling temps. GOOD 22c.
+First SFO inclusion.
+Houston
+89-92
+NWS 92 / OM 93 /
+Kalshi 91
+OM ABOVE by 1F
+■■
+OM 93F > 92F ceiling. Maritime Furnace miss-over risk. Sunny. S
+calm. GOOD 19c.
+OKC
+88-91
+NWS 88 / OM 92 /
+Kalshi 90
+OM ABOVE by 1F
+■■
+OM 1F above. SSE gusts 40 warm. 4F gap. PFL partly sunny.
+GOOD 19c.
+Minneapoli
+s
+77-80
+NWS 78 / OM 79 /
+Kalshi 79
+ALL INSIDE ■
+N
+
+======================================================================
+Issue #135
+======================================================================
+PURPLE SALMON EXPERIMENT — PAVLOV DAILY BRIEF
+Weather Market Intelligence
+Report
+Published to all subscribers | V7 Protocol Verified | May 13, 2026
+ May 13, 2026
+ Issue #135
+ 
+ACTIVE VIEWS
+8
+#134 RESULT
+5 / 6 ■
+STREAK
+3 WINS
+BLOCKED
+DC + MSP
+ISSUE #134 POST-MORTEM — MAY 12 — 5 FOR 6 — THIRD CONSECUTIVE WIN — RESCAN PLAY HITS
+5 FOR 6. THIRD CONSECUTIVE WINNING SESSION. The quality filter continues to deliver. Atlanta was the standout: after
+the report was published, a rescan of Open-Meteo showed the forecast had dropped from 76F to 72F — well below the
+published box floor (75F). The position was restructured in real time to a "74 or below" terminal and shared with subscribers. It
+hit. This is the Box Floor/Ceiling Check working in live conditions — the rescan detected the OM shift and the team adapted
+immediately. OKC hit 82-83 (lower leg). New Orleans hit 82-83 (lower leg). Phoenix hit 107-108. Austin hit 84-85 (six
+consecutive hits). Houston missed over — the Maritime Furnace ceiling limitation struck again.
+Position
+Box/Play
+Actual
+Result
+Alloc
+P/L
+Key
+Atlanta
+Rescan: 74
+or below
+74 or
+below
+HIT ■
+4%=$400
+Profit
+RESCAN PLAY: OM shifted 76→72. Restructured to terminal. Box
+Check worked live.
+OKC
+82-85
+82-83
+HIT ■
+3%=$300
++$49
+Lower leg. NWS (82F) was right. SSW warm advection.
+New
+Orleans
+80-83
+82-83
+HIT ■
+3%=$300
++$93
+Lower leg. PSW timing correct. NE gusts did not suppress.
+Phoenix
+105-108
+107-108
+HIT ■
+1%=$100
++$11
+Desert Clock. Upper leg. NWS/Kalshi scenario.
+Austin
+84-87
+84-85
+HIT ■
+1%=$100
++$11
+SIX consecutive hits. FRAGILE margin resolved. Lower leg.
+Houston
+84-87
+Over
+MISS ■
+3%=$300
+-$300
+Maritime Furnace CEILING failure. Missed OVER again. OM was
+low, actual was high.
+HOUSTON MISS-OVER PATTERN: Houston has now missed over in back-to-back appearances (#133 hit, #134 missed
+over). Maritime Furnace creates a floor but does NOT cap the ceiling. When conditions push hotter than NWS, the Maritime
+Furnace lets it run. Houston is included today at 1% FRAGILE cap only — the miss-over risk is explicitly flagged. AUSTIN
+SIX-HIT STREAK: KAUS is the most reliable station in our entire portfolio. Six consecutive hits across varying conditions and
+temperature ranges.
+BOX FLOOR/CEILING CHECK + V7 — TWO BLOCKED, TWO FLAGGED
+TEN POSITIONS IN TODAY'S PAVLOV DATA. After applying the Box Floor/Ceiling Check and V7 corrections, TWO ARE
+BLOCKED: DC (A4 + NWS and OM both above box ceiling) and Minneapolis (OM below floor + NNW cold advection). EIGHT
+POSITIONS PASS the filter. Five are SOURCE-COVERED. Three are flagged. Read the full check table before entering any
+position.
+Position
+Box
+Sources
+Check
+Assessment
+Phoenix
+99-102
+NWS 102 / OM 102 /
+Kalshi 101
+ALL INSIDE ■
+NWS=OM exact. Desert Clock. Falling temps A1/5 applied. GOOD
+26c.
+New
+Orleans
+82-85
+NWS 84 / OM 83 /
+Kalshi 84
+ALL INSIDE ■
+PSW mostly sunny. N 5 calm. Sources tight. GOOD 23c.
+San
+Antonio
+89-92
+NWS 90 / OM 90 /
+Kalshi 91
+ALL INSIDE ■
+NWS=OM exact. Sunny. SSE calm. No anchor. GOOD 23c.
+Atlanta
+78
+
+======================================================================
+Issue #134
+======================================================================
+PURPLE SALMON EXPERIMENT — PAVLOV DAILY BRIEF
+Weather Market Intelligence
+Report
+Published to all subscribers | V7 Protocol Verified | May 12, 2026
+ May 12, 2026
+ Issue #134
+ 
+ACTIVE VIEWS
+6
+#133 RESULT
+4 / 5 ■
+NET #133
++$500
+STREAK
+AUSTIN 5x
+ISSUE #133 POST-MORTEM — MAY 11 — 4 FOR 5 — +$500 NET — BACK-TO-BACK WINNING SESSIONS
+4 FOR 5. +$500 HYPOTHETICAL NET. Second consecutive winning session after the 3-for-3 sweep in Issue #132. Phoenix
+hit 108-109 (lower leg). San Antonio hit 84-85 (upper leg, no-anchor position delivered). Austin hit 81-82 (upper leg — FIVE
+CONSECUTIVE HITS, longest streak in the series). Houston hit 81-82 (lower leg — OM was 4F below box floor and it STILL
+hit, Maritime Furnace floor proven again). Minneapolis missed over — the FRAGILE position at 1% allocation. The FRAGILE
+cap at 1% contained the loss to $100. The OM-flagged positions (Austin, Houston) both hit. The filter is producing results:
+clean + flagged-but-justified positions are winning.
+Position
+Box
+Actual
+Result
+Alloc
+P/L
+Key
+Phoenix
+108-111
+108-109
+HIT ■
+4%=$400
++$55
+Desert Clock. Lower leg. Clean.
+San
+Antonio
+82-85
+84-85
+HIT ■
+3%=$300
++$148
+No anchor. Upper leg. NWS=OM agree.
+Austin
+79-82
+81-82
+HIT ■
+3%=$300
++$128
+FIVE consecutive hits. OM was 2F below floor — NWS was right.
+Houston
+81-84
+81-82
+HIT ■
+3%=$300
++$270
+OM 4F below floor — Maritime Furnace floor held AGAIN. Largest profit.
+Minneapolis
+67-70
+Over
+MISS ■
+1%=$100
+-$100
+FRAGILE 9c. Missed over. 1% cap contained.
+KEY VALIDATION FROM #133: Houston's Maritime Furnace floor has now protected against OM-below-box in two
+consecutive sessions. Austin's five-hit streak through OM flags, NNE gusts, and varying temperature ranges proves the PFL
+anchor at KAUS is reliable. FRAGILE positions continue to fail (Minneapolis over) — the 1% cap is essential. Two
+back-to-back winning sessions (#132: +$267, #133: +$500) show the quality filter is working.
+BOX FLOOR/CEILING CHECK + V7 CORRECTIONS
+Position
+Box
+Sources
+Check
+Assessment
+Atlanta
+75-78
+NWS 76 / OM 75 /
+Kalshi 77
+ALL INSIDE ■
+3 positive AFD. EXCELLENT 69c (!). E gusts 25. Strongest margin
+in series history.
+OKC
+82-85
+NWS 82 / OM 84 /
+Kalshi 84
+ALL INSIDE ■
+NWS lower, OM/Kalshi upper. SSW warm. ACCEPTABLE 14c.
+Clean.
+New
+Orleans
+80-83
+NWS 80 / OM 79 /
+Kalshi 82
+OM BELOW by 1F
+■■
+OM 1F below floor. NE gusts 25. EXCELLENT 30c absorbs risk.
+Houston
+84-87
+NWS 85 / OM 80 /
+Kalshi 86
+OM BELOW by 4F
+■■
+Strongest OM violation. 5F gap. Maritime Furnace proven 2x.
+GOOD 21c.
+Austin
+84-87
+NWS 85 / OM 83 /
+Kalshi 86
+OM BELOW by 1F
+■■
+OM 1F below. FRAGILE 10c. But: 5 consecutive hits. 1% cap.
+Phoenix
+105-10
+8
+NWS 107 / OM 106 /
+Kalshi 107
+ALL INSIDE ■
+Desert Clock. FRAGILE 10c. 1% cap.
+Seattle
+78-81
+NWS 78 / OM 79 /
+Kalshi 80
+ALL INSIDE ■
+Sources clean BUT A4 (certainty+2x uncertain) → 88%. Needs
+95%. NW wind. BLOCKED.
+SEATTLE BLOCKED: A4 (certainty + 2x uncertain) corrects 98% to 88%. Needs 95% ACCEPTABLE. NW wind 5-12 mph is
+the same cold advection direction that caused prio
+
+======================================================================
+Issue #131
+======================================================================
+PURPLE SALMON EXPERIMENT — PAVLOV DAILY BRIEF
+Weather Market Intelligence
+Report
+Published to all subscribers | V7 Protocol Verified | May 9, 2026
+ May 9, 2026
+ Issue #131
+ 
+ACTIVE VIEWS
+4
+#130 RESULT
+4 / 7
+BOX CHECK
+1 BLOCKED
+DEPLOYMENT
+13% ONLY
+ISSUE #130 POST-MORTEM — MAY 8 — 4 FOR 7 — BOX CHECK VALIDATED ON DC
+4 FOR 7. Austin hit 80-81 (upper leg). Minneapolis hit 72-73 (upper leg). OKC hit 85-86 (upper leg). Denver hit 68-69 (lower
+leg). Three misses: Chicago under (65-66, box floor was 67), DC over (73-74, box ceiling was 72), Philadelphia over (71-72,
+box ceiling was 70). DC was ranked #1 miss risk (1% allocation, A4 corrected, OM above ceiling). The Box Floor/Ceiling
+Check correctly predicted that miss. Philadelphia's three-way consensus at 69F was wrong by 2-3F — W gusts delivered
+warmth, not suppression. Chicago's NWS at box floor (67F) was too optimistic — actual undershot by 2F. Key learning:
+FRAGILE margin positions (Philly 9c) remain dangerous even with perfect source agreement.
+Position
+Box
+Actual
+Result
+Alloc
+P/L
+Key
+Austin
+78-81
+80-81
+HIT ■
+4%=$400
++$229
+PFL delivered. Upper leg hit. Kalshi (80F) was closest source.
+Minneapolis
+70-73
+72-73
+HIT ■
+2%=$200
++$39
+Upper leg. WNW gusts did not suppress despite 30mph flag.
+NWS/OM consensus held.
+OKC
+83-86
+85-86
+HIT ■
+3%=$300
++$54
+Upper leg. SSW warm advection pushed above NWS. OM (86F)
+was exactly right.
+Denver
+68-71
+68-69
+HIT ■
+3%=$300
++$63
+Lower leg. NWS (68F) was exactly right at floor. Sunny + mild N
+wind.
+Chicago
+67-70
+65-66
+UNDER
+MISS ■
+5%=$500
+-$500
+Missed UNDER. NWS at floor (67F) overshot by 2F. Largest loss —
+largest allocation.
+Philly
+67-70
+71-72 OVER
+MISS ■
+2%=$200
+-$200
+Three-way consensus (69F) wrong by 2-3F. W gusts delivered
+warmth. FRAGILE margin = no buffer.
+DC
+69-72
+73-74 OVER
+MISS ■
+1%=$100
+-$100
+PREDICTED by Box Floor/Ceiling Check. OM (73F) was right. A4 +
+OM flag = correct call. 1% = contained.
+NET SESSION: +$229+$39+$54+$63-$500-$200-$100 = -$415 (hypothetical). Chicago at 5% was the costliest miss. The
+SOURCE-COVERED check passed Chicago (all sources inside box), but NWS at the box floor overshot by 2F. LESSON:
+When NWS sits exactly at the box floor, any NWS overforecast = immediate miss-under. Going forward, positions where
+NWS equals the box floor should receive reduced sizing or a lower-leg extension.
+BOX FLOOR/CEILING CHECK — ONE POSITION BLOCKED TODAY
+THE BOX FLOOR/CEILING CHECK BLOCKED MINNEAPOLIS TODAY. Open-Meteo (60F) is 2F below the box floor (62F).
+NW wind 10-15 mph with gusts to 25 mph = cold advection. This is the exact pattern that has caused every miss-under in our
+recent history: OM below box + cold advection wind = actual lands below box floor. Minneapolis's Pavlov scored 98%, but the
+box does not cover the OM scenario. Rather than publish a position that repeats the miss-under pattern, Minneapolis is
+moved to PASS. This is the Box Floor/Ceiling Check working as designed.
+Position
+Box
+Sources
+Check
+Assessment
+Austin
+87-90
+NWS 88 / OM 92 /
+Kalshi 
+
+======================================================================
+Issue #124
+======================================================================
+PURPLE SALMON EXPERIMENT — PAVLOV DAILY BRIEF
+Weather Market Intelligence
+Report
+Published to all subscribers | V7 Protocol Verified | May 2, 2026
+ May 2, 2026
+ Issue #124
+ 
+ACTIVE VIEWS
+7
+#123 RESULT
+3 / 5 ■
+LATE SCAN
+9:20 AM CDT
+CHICAGO A4
+CORRECTED
+LATE SCAN NOTICE — IMPORTANT: Today's Pavlov scan completed at 9:20 AM CDT — approximately 80 minutes later
+than the standard 7:35 AM publication window. Several stations already have running highs above their early-morning
+baseline as a result. Philadelphia (55°F running high), New Orleans (63°F), Austin (61°F at KAUS), and DC (54°F at KDCA)
+are all actively warming. The scan time is noted in each position card. Because the morning warm-up is already underway, the
+monitoring checkpoints in the intraday exit playbooks are compressed. Read the station observation time on each position
+card before entering. If a station is already well above the early-morning baseline, adjust your entry timing and monitoring
+window accordingly.
+ISSUE #123 POST-MORTEM — MAY 1 RESULTS — 3 FOR 5
+MIXED SESSION — Three hits, two misses. Denver and Seattle hit cleanly. Philadelphia confirmed the lower leg. Boston
+missed over — the high landed at 64–65°F, one bucket above the box maximum. Phoenix missed under at 89–90°F, below
+the box minimum of 91°F — but the momentum single on 91°–92°F was available all day at multiple entry windows and
+produced returns for subscribers monitoring intraday. Both misses have documented root causes below.
+Position
+V7
+Box
+Actual
+Result
+Momentum
+Root Cause
+Boston
+98%
+61°–64°F
+64–65°F
+MISS —
+OVER
+—
+High exceeded box maximum by 1°F. NW wind stayed
+very light all day — below 6 mph. No cold advection. Full
+solar heating on a sunny day pushed above 64.5°F.
+Should have surfaced "64 or above" terminal.
+Denver
+97%
+60°–63°F
+60–61°F
+HIT ■
+—
+NWS said 60°F. Actual 60–61°F. Lower leg paid. KDEN
+Amendment 9 penalty correctly applied. Rain after noon
+arrived after peak heating.
+Seattle
+93%
+72°–75°F
+72–73°F
+HIT ■
+—
+NWS said 72°F. Actual 72–73°F. Lower leg paid exactly.
+N wind 3–9 mph held at light end. Partly sunny delivered
+NWS target, not Kalshi 74°F.
+Philadelphia
+94%
+65°–68°F
+65–66°F
+HIT ■
+—
+Below-threshold position (94% corrected, needed 95%).
+Included at conservative sizing. Hit the lower leg. 850mb
+Proxy delivered. AFD contradiction resolved in favor of the
+physical setup.
+Phoenix
+98%
+91°–94°F
+89–90°F
+MISS —
+UNDER
+HIT ■
+High came in below box minimum. NWS said 92°F, actual
+was 89–90°F — 2°F below the box floor. Momentum
+single on 91°–92°F was available all day at multiple entry
+points and produced returns.
+BOSTON — MISS OVER + TERMINAL LESSON
+Box published
+61°–62°F + 63°–64°F — three-way consensus at 63°F (NWS, OM, Kalshi)
+Actual high
+64–65°F — 1°F above the box maximum of 64.5°F
+Why it missed
+NW wind held below 6 mph all day — effectively calm. No cold advection
+whatsoever. Full sunny-day solar heating at Logan on a calm day pushed
+the high 1–2°F above what even the three-way consensus predicted.
+Termin
